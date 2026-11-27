@@ -7,7 +7,7 @@ FetchContent_Declare(imgui GIT_REPOSITORY https://github.com/ocornut/imgui.git G
 FetchContent_MakeAvailable(imgui)
 
 set(DOBBY_GENERATE_SHARED OFF CACHE BOOL "" FORCE)
-FetchContent_Declare(dobby GIT_REPOSITORY https://github.com/jmpews/Dobby.git GIT_TAG master)
+FetchContent_Declare(dobby GIT_REPOSITORY https://github.com/jmpews/Dobby.git GIT_TAG latest)
 FetchContent_MakeAvailable(dobby)
 
 add_library(mod SHARED
